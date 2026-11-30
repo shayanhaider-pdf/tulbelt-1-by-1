@@ -260,6 +260,13 @@ const CORE_FEATURES = [
       "In the app editor, add a clipboard button beside Variables in the top toolbar listing the last 25 things you copied on this Tulip instance (text, plus Tulip items such as triggers). Click one to put it back on the clipboard. Each instance keeps its own list, in this browser, until you clear it.",
     defaultEnabled: true,
   },
+  {
+    id: "show-canvas-grid",
+    name: "Show 25px Canvas Grid",
+    description:
+      "Show a visual grid every 25 canvas pixels on the app editor's step. The grid follows zoom and pan, and its display is independent of widget snapping.",
+    defaultEnabled: false,
+  },
 ];
 
 // Edition-specific features (Tulbelt Plus) go last so the index-based rule IDs
